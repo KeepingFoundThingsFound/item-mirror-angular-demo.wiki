@@ -20,9 +20,9 @@ easier. These can be installed on all platforms with ease.
 
 ### Compass
 
-Compass is a requirement for [Sass](http://sass-lang.com/). Sass is
+Compass is a requirement for [Sass](http://sass-lang.com/) (quick introduction [here](http://sass-lang.com/guide)). Sass is
 short for syntactically awesome stylesheets. It's an extension of
-regular CSS that's 100% compatible with ordinary CSs, but has
+regular CSS that's 100% compatible with ordinary CSS, but has
 extremely useful features like variables.
 
 You'll need to install Compass on your machine in order to get it
@@ -254,6 +254,8 @@ The dropbox-auth service also needs to know about this in order to function prop
 
 - The authDriver uses the proper redirect URL, and
 - The client credentials match that of your dropbox application
+
+Additionally, when you first create the dropbox app there will
 
 ### An Aside on Testing within Angular
 
