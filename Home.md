@@ -1,4 +1,4 @@
-# Item Mirror Angular Tutorial
+#Item Mirror Angular Tutorial
 
 ## Getting Started
 
@@ -8,9 +8,15 @@ NPM, Grunt and Bower are systems that aren't required for javascript
 development, but have a lot of features that make it much, much
 easier. These can be installed on all platforms with ease.
 
-1. [NPM](http://blog.npmjs.org/post/85484771375/how-to-install-npm)
-2. [Grunt](http://gruntjs.com/installing-grunt)
-3. [Bower](http://bower.io/#install-bower)
+1. **NPM** (the Node Package Manager) is a tool that can be be used to easily install packages that you want to use either globally on your machine, or locally for a single project. Npm's strength comes from the fact it uses a _nested dependency tree_, or in other words, it downloads all of the dependencies that each package needs as well as the package itself. That being said, it can take a longer time to execute so it's most commonly used on developer dependancies (uglify, jshint, etc.)
+    - A beginners guide to NPM can be found [here](http://www.sitepoint.com/beginners-guide-node-package-manager/) 
+    - An installation guide can be found [here](http://blog.npmjs.org/post/85484771375/how-to-install-npm) 
+2. **Grunt** is task-based command line build tool used for JavaScript projects. Through the use of commands written into a Gruntfile.js folder, many tasks (packages you can install via NPM) can be run at once. This allows for us to easily gain tools that will help greatly in the development process of our app, such as running our site on a local server or generating a version of our app that can be easily pushed to a website.
+    - A beginner's guide to Grunt can be found [here](http://code.tutsplus.com/tutorials/meet-grunt-the-build-tool-for-javascript--net-24856)
+    - An installation guide can be found [here](http://gruntjs.com/installing-grunt)
+3. **Bower**, much like NPM, is a package-installing tool. However, Bower doesn't automatically download the dependencies for each package automatically - it leaves it up to the user to specify which dependencies to include. These choices can be included in a bower.json file that can be passed on to allow for any computer to use Bower to get the dependancies automatically. While Bower takes more time to set up, it's good for work front end as it's more lightweight then NPM. 
+    - A beginner's guide to installing and using Bower can be found [here](http://blog.teamtreehouse.com/getting-started-bower)
+    - A helpful video tutorial of the basics can be found [here](https://egghead.io/lessons/bower-introduction-and-setup)
 
 ### Compass
 
