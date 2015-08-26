@@ -1,6 +1,9 @@
 #Item Mirror Angular Tutorial
 
-## Getting Started
+## Index
+- [Getting Started](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#gettingstarted)
+
+## <a name="gettingstarted">Getting Started</a>
 
 ### NPM, Grunt, and Bower
 
