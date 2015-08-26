@@ -246,6 +246,12 @@ match what you use in your application. If you're developing locally then it's
 fine to use a regular HTTP redirect, however if you develop remotely then you
 must also ensure that the redirect is over __HTTPS__.
 
+![Example of Creating App on Dropbox](http://i.imgur.com/WrhytBi.png?1)
+
+
+***
+
+
 If for some reason the redirect isn't an exact match, then you will get an error during the Oauth2 process, and it will specify that the redirect doesn't match.
 
 For this application, the redirect that I use for remote development is: `https://thordev.me:9001/misc/oauth_reciever.html`. Note how even the protocol and port need to be specified in order for it to work properly. You can however, specify multiple redirect URIs, to meet the needs of different development environments.
@@ -255,7 +261,10 @@ The dropbox-auth service also needs to know about this in order to function prop
 - The authDriver uses the proper redirect URL, and
 - The client credentials match that of your dropbox application
 
-Additionally, when you first create the dropbox app there will
+Additionally, when you first create your Dropbox app it will only be enabled for use by your Dropbox account. To allow for others to use your application, click on the "Enable additional users" button. Dropbox will then allow up to 100 Dropbox accounts the ability to connect to your application.
+
+![Enabling Additional Users](http://i.imgur.com/1KwZ6og.png)
+
 
 ### An Aside on Testing within Angular
 
