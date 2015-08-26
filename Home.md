@@ -14,7 +14,14 @@
     - [Dropbox Authentication](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#dboxauth)
     - [Dropbox Application Authentication](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#dboxappauth)
     - [An Aside on Testing within Angular](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#testingangular)
-- 
+- [Diving into the Application](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#application)
+    - [Replacing Yeomen Defaults](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#replacingyeodefaults)
+    - [Working with ItemMirror Data](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#imdata)
+        - [Controller Example](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#controllerexample)
+        - [View Example](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#viewexample)
+        - [How it Works](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#howitworks)
+        - [Adding Angular Features](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#addingangularfeatures)
+        - [Filters](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#filters)
 
 ## <a name="gettingstarted">Getting Started</a>
 
@@ -509,12 +516,12 @@ view updates the changes. So deleting an association will instantly remove it
 from the view. This data driven model is what gives Angular so much power, and
 we can now start using Angular's features to simplify our application.
 
-#### Adding Angular Features
+#### <a name="addingangularfeatures">Adding Angular Features</a>
 
 Let's take advantage of all the Angular features that are available to
 demonstrate the power of Angular.
 
-##### Filters
+##### <a name="filters">Filters</a>
 
 In Angular filters are used to reduce the items in an array. Let's add a
 searchbox for our application that will let users search for files in the
