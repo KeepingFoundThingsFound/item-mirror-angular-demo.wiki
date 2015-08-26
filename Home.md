@@ -58,7 +58,7 @@ The first thing that you need to do is handle all of the boilerplate
 that comes with a web application. There’s many different components
 to modern webapps, and setting things up manually can be a bit of a
 pain. Luckily, Yeoman exists to make starting an application easy, by
-setting up grunt, HTML, and CSS automatically with sane defaults.
+setting up grunt, HTML, and CSS automatically with sane defaults. To see a quick introduction to Yeoman go [to their site](http://yeoman.io/learning/).
 
 Start by installing Yeoman with npm
 
@@ -181,6 +181,18 @@ automatically open up with the page rendered under
 `http://localhost:9000`. Since we haven't made any edits, it should
 show the default Yeoman scaffolding page. Go into the console and
 check to make sure jquery and bootstrap haven't loaded as well.
+
+### <a name="deployingsite">Creating a Distributable Version of your Application</a>
+
+Eventually, once the application is fleshed out enough, the time will come to upload it to someplace on the web. Unfortunately, trying to upload your files and dependancies as is won't likely result in a usable app, as your bower_components folder will be full of hundreds of nested files that would need to be uploaded individually. Fortunately Grunt comes with a simple command that will create a folder with a  distributable-friendly version of your application.
+
+To do this is simple, just type the following command into your terminal while at the root of your project:
+
+```bash
+grunt build
+```
+
+This will populate the "dist" folder with a minified, uglified, and easily-deployable version of your application. 
 
 ## <a name="itemmirrorsetup">ItemMirror Specific Setup</a>
 
