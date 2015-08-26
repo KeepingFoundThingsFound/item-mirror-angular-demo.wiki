@@ -9,7 +9,7 @@
     - [Editing the Wiredep Task](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#editingwiredeptask)
     - [Enabling Bootstrap Directives](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#bootstrapdirectives)
     - [Testing](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#testing)
-    - [Creating a Distributable Version of your Application](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#depoloyingsite)
+    - [Creating a Distributable Version of your Application](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#deployingsite)
 - [ItemMirror Specific Setup](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#itemmirrorsetup)
     - [ItemMirror Services](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#itemmirrorservices)
     - [Dropbox Authentication](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#dboxauth)
@@ -351,7 +351,7 @@ biggest concept to understand is how to utilize
 [dependency injection](https://docs.angularjs.org/guide/di) to write
 proper tests.
 
-## <a name="application">"Diving into the Application</a>
+## <a name="application">Diving into the Application</a>
 
 Now that the setup for everything is complete, we can begin writing
 some actual code and start developing our application!
