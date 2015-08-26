@@ -2,10 +2,23 @@
 
 ## Index
 - [Getting Started](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#gettingstarted)
+    - [NPM, Grunt, and Bower](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#npmgruntandbower)
+    - [Compass](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#compass)
+    - [Yeoman Scaffolding](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#yeomanscaffolding)
+    - [Bower and NPM Packages](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#bowerandnpmpackages)
+    - [Editing the Wiredep Task](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#editingwiredeptask)
+    - [Enabling Bootstrap Directives](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#bootstrapdirectives)
+    - [Testing](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#testing)
+- [ItemMirror Specific Setup](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#itemmirrorsetup)
+    - [ItemMirror Services](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#itemmirrorservices)
+    - [Dropbox Authentication](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#dboxauth)
+    - [Dropbox Application Authentication](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#dboxappauth)
+    - [An Aside on Testing within Angular](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#testingangular)
+- 
 
 ## <a name="gettingstarted">Getting Started</a>
 
-### NPM, Grunt, and Bower
+### <a name="npmgruntandbower">NPM, Grunt, and Bower</a>
 
 NPM, Grunt and Bower are systems that aren't required for javascript
 development, but have a lot of features that make it much, much
@@ -21,7 +34,7 @@ easier. These can be installed on all platforms with ease.
     - A beginner's guide to installing and using Bower can be found [here](http://blog.teamtreehouse.com/getting-started-bower)
     - A helpful video tutorial of the basics can be found [here](https://egghead.io/lessons/bower-introduction-and-setup)
 
-### Compass
+### <a name="compass">Compass</a>
 
 Compass is a requirement for [Sass](http://sass-lang.com/) (quick introduction [here](http://sass-lang.com/guide)). Sass is
 short for syntactically awesome stylesheets. It's an extension of
@@ -32,7 +45,7 @@ You'll need to install Compass on your machine in order to get it
 working. It's built on ruby, so that will also need to be
 installed. Follow the [installation instructions here](http://compass-style.org/install/).
 
-### Yeoman Scaffolding
+### <a name="yeomanscaffolding">Yeoman Scaffolding</a>
 
 The first thing that you need to do is handle all of the boilerplate
 that comes with a web application. There’s many different components
@@ -75,7 +88,7 @@ added later if you accidently forget to include one.
 Now that we have the scaffolding finished, we need to use npm and
 bower to install the necessary dependencies for the application.
 
-### Bower and NPM packages
+### <a name="bowerandnpmpackages">Bower and NPM packages</a>
 
 ```bash
 $ bower install
@@ -101,7 +114,7 @@ a few organizational headaches, and makes updating packages simple if
 we want to. You could also just download the files or clone the
 repository manually if desired.
 
-### Editing the Wiredep Task
+### <a name="editingwiredeptask">Editing the Wiredep Task</a>
 
 One little adjustment that we need to make is editing the wiredeps
 grunt task. Specifically, we need to add a couple of file exclusions
@@ -112,9 +125,9 @@ exclude: ['jquery.js', 'bootstrap.js'], // Interferes with Angular
 
 ```
 
-This is done to prevent jquery and bootstrap's js from loading. Each of these interferes with the way Angular manipulates the DOM, and can lead to some strange bugs.
+This is done to prevent jquery and bootstrap's JavaScript from loading. Each of these interferes with the way Angular manipulates the DOM, and can lead to some strange bugs.
 
-### Enabling Boostrap Directives
+### <a name="bootstrapdirectives">Enabling Boostrap Directives</a>
 
 You might wonder how we utilize all of the cool UI elements that
 bootstrap comes with if we disable the bootstrap. Not to worry,
@@ -143,7 +156,7 @@ Angular
   ])
 ```
 
-### Testing to make sure it all works
+### <a name="testing">Testing to make sure it all works</a>
 
 There's a lot of libraries and setup that we've gone through at this
 point, and before going any further, you should test to make sure
@@ -162,7 +175,7 @@ automatically open up with the page rendered under
 show the default Yeoman scaffolding page. Go into the console and
 check to make sure jquery and bootstrap haven't loaded as well.
 
-## Item Mirror Specific Setup
+## <a name="itemmirrorsetup">ItemMirror Specific Setup</a>
 
 Now that everything is set up, we’re finally ready to begin writing
 some stuff. Before we begin altering the interface and creating our
@@ -186,7 +199,7 @@ our model be based on a RESTful interface, we’re getting all of our
 data through the ItemMirror. It’s slightly unconventional, but all of
 these frameworks are flexible enough to allow for this.
 
-### The Item Mirror Services
+### <a name="itemmirrorservices">The Item Mirror Services</a>
 
 In Angular, a service is a way of sharing persistent data between
 controllers. The functionality it provides is just what we need to
@@ -210,7 +223,7 @@ framework.
 Since actually writing this service is a complicated task, just copy
 the file from this repository and trust that it (mostly) works.
 
-### Dropbox Authentication
+### <a name="dboxauth">Dropbox Authentication</a>
 
 Another service that we need to create is the dropbox authentication
 service. In the future this type of work will be done directly through
@@ -235,7 +248,7 @@ right now.
 $ bower install dropbox-build --save
 ```
 
-#### Dropbox Application Authentication
+#### <a name="dboxappauth">Dropbox Application Authentication
 
 In addition to having users authenticate their own dropbox accounts, we need
 to provide dropbox with authentication for our application. The driver itself
@@ -269,7 +282,7 @@ Additionally, when you first create your Dropbox app it will only be enabled for
 ![Enabling Additional Users](http://i.imgur.com/1KwZ6og.png)
 
 
-### An Aside on Testing within Angular
+### <a name="testingangular">An Aside on Testing within Angular</a>
 
 Angular is a very test driven framework, and it provides the tools for
 us to write tests for _everything_ we write. Due to the prototypical
@@ -318,12 +331,12 @@ biggest concept to understand is how to utilize
 [dependency injection](https://docs.angularjs.org/guide/di) to write
 proper tests.
 
-## Diving into the Application
+## <a name="application">"Diving into the Application</a>
 
 Now that the setup for everything is complete, we can begin writing
 some actual code and start developing our application!
 
-### Replacing the Yeoman Defaults
+### <a name="replacingyeodefaults">Replacing the Yeoman Defaults</a>
 
 Yeoman was kind enough to add some default content for us to look at,
 but we aren't exactly interested in keeping it. Let's replace the
@@ -380,7 +393,7 @@ add animations. Angular's documentation gives examples of using
 animations for almost all of it's directives, and these play nicely
 with bootstrap. Edit main sass file `app/styles/main.scss`.
 
-### Working with ItemMirror Data
+### <a name="imdata">Working with ItemMirror Data</a>
 
 We've partitioned our two routes, but we still don't have any actual data to
 interact with. Let's change that by actually interacting with the data. We'll
@@ -395,7 +408,7 @@ To keep things simple, we'll just add the ability to delete associations, and
 possibly move into the mirror of a grouping item.
 
 
-#### Controller Example
+#### <a name="controllerexample">Controller Example</a>
 
 Take a look at the code to see how easy is. Here's the controller:
 
@@ -425,7 +438,7 @@ Take a look at the code to see how easy is. Here's the controller:
 
 Essentially it starts up, and then defines some helper functions that we'll use in the view.
 
-#### View Example
+#### <a name="viewexample">View Example</a>
 
 The HTML for the page looks like this:
 
@@ -453,7 +466,7 @@ The HTML for the page looks like this:
 </div>
 ```
 
-#### How it Works
+#### <a name="howitworks">How it Works</a>
 
 You could take a look at the HTML and probably make an educated guess as to
 what it looks like because it's so expressive. We title the view with the
