@@ -9,6 +9,7 @@
     - [Editing the Wiredep Task](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#editingwiredeptask)
     - [Enabling Bootstrap Directives](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#bootstrapdirectives)
     - [Testing](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#testing)
+    - [Creating a Distributable Version of your Application](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#depoloyingsite)
 - [ItemMirror Specific Setup](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#itemmirrorsetup)
     - [ItemMirror Services](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#itemmirrorservices)
     - [Dropbox Authentication](https://github.com/KeepingFoundThingsFound/item-mirror-angular-demo/wiki/Home#dboxauth)
@@ -182,7 +183,7 @@ automatically open up with the page rendered under
 show the default Yeoman scaffolding page. Go into the console and
 check to make sure jquery and bootstrap haven't loaded as well.
 
-### <a name="deployingsite">Creating a Distributable Version of your Application</a>
+### <a name="deployingsite">Creating a Deployable Version of your Application</a>
 
 Eventually, once the application is fleshed out enough, the time will come to upload it to someplace on the web. Unfortunately, trying to upload your files and dependancies as is won't likely result in a usable app, as your bower_components folder will be full of hundreds of nested files that would need to be uploaded individually. Fortunately Grunt comes with a simple command that will create a folder with a  distributable-friendly version of your application.
 
